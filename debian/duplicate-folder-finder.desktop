@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Duplicate Folder Finder
+Comment=Buscar directorios con nombres iguales
+Exec=duplicate-folder-finder
+Icon=system-search
+Terminal=false
+Type=Application
+Categories=Utility;FileTools;
